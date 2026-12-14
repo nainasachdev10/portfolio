@@ -14,7 +14,7 @@ export default function About() {
 
   return (
     <main>
-      <section className="section-wrap" style={{ background: 'var(--bg)', minHeight: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
+      <section className="section-wrap page-fit">
         <div className="section-inner">
           <span className="lbl lbl-light">Background</span>
           <h2 className="s-heading s-heading-light">About</h2>

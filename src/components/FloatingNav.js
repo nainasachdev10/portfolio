@@ -10,6 +10,7 @@ const BriefcaseIcon  = () => <svg width="17" height="17" viewBox="0 0 24 24" fil
 const LayersIcon     = () => <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>;
 const MailIcon       = () => <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>;
 
+
 const navItems = [
   { path: '/',           label: 'Home',       Icon: HomeIcon },
   { path: '/about',      label: 'About',      Icon: UserIcon },
