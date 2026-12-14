@@ -38,12 +38,10 @@ export default function About() {
               <RoughNotation type="bracket" brackets={['left', 'right']}
                 show={showBracket} color={accentColor} strokeWidth={1.8} animationDuration={900} padding={8}>
                 <div style={{ padding: '0.25rem 0' }}>
-                  <p style={{ fontSize: '0.95rem', lineHeight: 1.9, marginBottom: '1.25rem', color: 'var(--text)' }}>
-                  I'm a developer who builds at the intersection of decentralized systems and AI, an engineer by degree (AI & Data Science, Mumbai University). My work spans the full stack - onchain protocol logic, backend infrastructure, and the interfaces that tie it all together.
-                  </p>
-                  <p style={{ fontSize: '0.95rem', lineHeight: 1.9, color: 'var(--text)' }}>
-                  Outside of work, I stay close to what's emerging - new protocols, new models, new primitives. I am active part of web3 builder communities. You'll find me at hackathons, builder meetups, and ecosystem events, or deep in a rabbit hole about whatever I'm currently building.
-                  </p>
+                  <p style={{ fontSize: '0.95rem', lineHeight: 1.9, marginBottom: '1.25rem', color: 'var(--text)' }}>I'm a full-stack AI engineer building at the intersection of AI and web3, with a degree in AI &amp; Data Science (Mumbai University). Most of my work is on AI agents and onchain systems: multi-agent workflows, agents that can transact and pay, and the products built around them. That covers protocol logic, backend infrastructure and the interfaces that tie it together.</p>
+                  <p style={{ fontSize: '0.95rem', lineHeight: 1.9, marginBottom: '1.25rem', color: 'var(--text)' }}>I also lead Dev3Pack's India chapter. I run hackathons, build stations and meetups, and bring more women and student developers into the space. Building keeps my community work grounded in what's actually hard, and the community keeps showing me what's worth building next.</p>
+                  <p style={{ fontSize: '0.95rem', lineHeight: 1.9, marginBottom: '1.25rem', color: 'var(--text)' }}>I build things that work, explain them clearly, and grow alongside people who are building too.</p>
+                  <p style={{ fontSize: '0.95rem', lineHeight: 1.9, color: 'var(--text)' }}>Sometimes I write about what I'm building and learning - <a href="https://nainaasachdev.substack.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)' }}>nainaasachdev.substack.com</a></p>
                 </div>
               </RoughNotation>
             </div>

@@ -16,7 +16,7 @@ export const projects = [
     desc: 'Autonomous content creation system for X, YouTube, and Instagram. Define your niche once - the system researches trends, generates scripts, creates media, and publishes daily, completely hands-free.',
     tech: ['Next.js', 'Python', 'FastAPI', 'Supabase', 'n8n', 'Gemini', 'Telegram Bot'],
     github: 'https://github.com/nainasachdev10/origami',
-    demo: 'https://origami-agent.vercel.app/login',
+    demo: 'https://origami-agent.vercel.app/',
   },
   {
     label: 'Stellar DApp',
