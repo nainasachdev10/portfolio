@@ -130,7 +130,7 @@ export const experiences = [
     accent: '#6aabce',
   },
   {
-    label: 'Feb 2026 – Present',
+    label: 'Feb 2026 – Aug 2026',
     title: 'DevRel Ambassador',
     org: 'BASE',
     desc: 'Supporting developers on Discord and feeding docs gaps back into the documentation.',
@@ -153,20 +153,20 @@ export const education = {
 
 export const skillGroups = [
   {
-    cat: 'AI / ML',
-    items: ['LLM APIs', 'Multi-agent Systems', 'LangGraph', 'MCP', 'Tool Calling', 'RAG', 'Vector Databases', 'Evals', 'Prompt Engineering', 'Human-in-the-loop Workflows'],
+    cat: 'AI/ML',
+    items: ['LLM APIs', 'Multi-agent Systems', 'LangGraph', 'MCP', 'Tool Calling', 'RAG', 'Vector Databases', 'Evals', 'Human-in-the-loop Workflows'],
   },
   {
     cat: 'Infra',
-    items: ['Inngest', 'Supabase', 'PostgreSQL', 'Docker', 'n8n', 'PostHog', 'Foundry', 'Hardhat'],
+    items: ['Inngest (durable workflows & background jobs)', 'Supabase', 'PostgreSQL', 'Docker', 'n8n', 'PostHog'],
   },
   {
     cat: 'Languages',
-    items: ['TypeScript', 'Python', 'JavaScript', 'Rust', 'Solidity', 'SQL'],
+    items: ['TypeScript', 'Python', 'JavaScript', 'Rust', 'Solidity', 'Noir', 'SQL'],
   },
   {
     cat: 'Technologies',
-    items: ['Next.js', 'React', 'Node.js', 'FastAPI', 'Tailwind CSS', 'Ethers.js', 'Wagmi', 'Viem', 'OnchainKit', 'Farcaster MiniKit', 'Scaffold-ETH 2', 'RainbowKit'],
+    items: ['Next.js', 'React', 'Node.js', 'FastAPI', 'Tailwind CSS', 'Base', 'ZK Proofs', 'Uniswap v4 Hooks'],
   },
 ];
 
