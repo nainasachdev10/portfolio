@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef, createContext, useContext } from 'r
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import FloatingNav from './components/FloatingNav';
-import ThemeToggle from './components/ThemeToggle';
 import Footer from './components/Footer';
 import PagePaging, { PAGES } from './components/PagePaging';
 import Home from './pages/Home';
@@ -11,6 +10,7 @@ import Projects from './pages/Projects';
 import Experience from './pages/Experience';
 import Skills from './pages/Skills';
 import Contact from './pages/Contact';
+import Comic from './pages/Comic';
 
 export const ThemeContext = createContext();
 export function useTheme() { return useContext(ThemeContext); }
@@ -40,6 +40,7 @@ function AnimatedRoutes() {
           <Route path="/experience"   element={<Experience />} />
           <Route path="/skills"       element={<Skills />} />
           <Route path="/contact"      element={<Contact />} />
+          <Route path="/comic"        element={<Comic />} />
         </Routes>
       </motion.div>
     </AnimatePresence>
@@ -51,7 +52,6 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('portfolio-theme', theme);
   }, [theme]);
 
   const toggleTheme = () => setTheme(t => t === 'dark' ? 'light' : 'dark');
@@ -61,7 +61,6 @@ export default function App() {
       <BrowserRouter>
         <PagePaging />
         <FloatingNav />
-        <ThemeToggle />
         <AnimatedRoutes />
         <Footer />
       </BrowserRouter>

@@ -44,13 +44,13 @@
 
 /* ── reset ── */
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; overflow-x: hidden; }
+html { scroll-behavior: smooth; overflow-x: clip; }
 body {
   font-family: 'Inter', -apple-system, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip; /* clip, not hidden: hidden makes body a scroll box and breaks position: sticky */
   transition: background 0.3s, color 0.3s;
 }
 h1,h2,h3,h4,h5 { font-family: 'Space Grotesk','Inter',sans-serif; }
@@ -108,6 +108,8 @@ main { min-height: 100vh; display: flex; flex-direction: column; }
   display: block;
   object-fit: contain;
 }
+/* ink drawing is navy on transparent: at night it sits on a cream "printed" card, like the comic panels */
+[data-theme="dark"] .hero-avatar-img { background: #f4efe6; padding: 10px 10px 0; box-shadow: 4px 4px 0 var(--accent); }
 .hero-content-col {
   max-width: 580px;
 }
@@ -355,49 +357,6 @@ a.pcard:hover .pcard-arrow { transform: translate(2px, -2px); }
   transition: color 0.12s, background 0.12s, opacity 0.12s;
 }
 
-/* ══════════════════════════════════════════
-   THEME TOGGLE
-══════════════════════════════════════════ */
-.theme-toggle-btn {
-  position: fixed;
-  top: 1.1rem;
-  right: 1.1rem;
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  background: var(--bg-card);
-  border: 1.5px solid var(--accent);
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--accent);
-  z-index: 1001;
-  box-shadow: 0 0 0 0 rgba(91,151,197,0.35), var(--shadow);
-  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
-  animation: toggle-pulse 3s ease-in-out infinite;
-}
-.theme-toggle-btn:hover {
-  background: var(--bg-card);
-  box-shadow: 0 0 0 6px rgba(91,151,197,0.18), var(--shadow-hover);
-  transform: scale(1.08);
-}
-@keyframes toggle-pulse {
-  0%, 100% { box-shadow: 0 0 0 0px rgba(91,151,197,0.28), var(--shadow); }
-  50%       { box-shadow: 0 0 0 7px rgba(91,151,197,0.10), var(--shadow); }
-}
-@keyframes toggle-pop {
-  0%   { transform: scale(1); }
-  35%  { transform: scale(0.82) rotate(15deg); }
-  70%  { transform: scale(1.18) rotate(-8deg); }
-  100% { transform: scale(1)   rotate(0deg); }
-}
-@keyframes toggle-spin {
-  from { transform: rotate(0deg); }
-  to   { transform: rotate(360deg); }
-}
-.theme-toggle-pop  { animation: toggle-pop 0.48s cubic-bezier(0.34, 1.56, 0.64, 1) !important; }
-.theme-toggle-spin { animation: toggle-spin 0.42s ease-out; }
 
 /* ── utility ── */
 .link-underline { position: relative; }
@@ -481,3 +440,8 @@ a.pcard:hover .pcard-arrow { transform: translate(2px, -2px); }
 /* Hero blurb: one sentence per line on wider screens */
 .hero-line { display: block; }
 @media (min-width: 769px) { .hero-line { white-space: nowrap; } }
+
+/* Chatbase bubble: lift it clear of the floating nav on phones */
+@media (max-width: 760px) {
+  #chatbase-bubble-button { bottom: 92px !important; }
+}
